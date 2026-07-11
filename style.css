@@ -1,0 +1,139 @@
+body{
+    background-color: lightblue;
+
+}
+h1{
+    color: purple;
+    font-size: 40px;
+    text-align: center;
+}
+P{
+    text-align: center;
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+.container{
+    width: 80%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;   
+}
+.hero{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+        padding: 40px;
+        background-color: #fafafa;
+    }
+.hero img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    border: 4px solid white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+nav{
+    text-align: right;
+    padding: 20px;
+}
+nav a{
+    text-decoration: none;
+    margin: 15px;
+    color: black;
+    font-weight: bold;
+}
+button{
+    background-color: #0077cc;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+}
+.hero-text{
+    text-align: left;
+    width: 50%;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+section {
+    margin-top: 30px;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+.skills {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.skill{
+    background-color: white;
+    color: #0077cc;
+    border: 2px solid #0077cc;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.skill:hover{
+    background-color: #0077cc;
+    color: white;
+    transform: translateY(-5px);
+}
+.project {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+}
+#contact a{
+    color: #0077cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover{
+    text-decoration: underline;
+}
+#about p{
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-top: 15px;
+}
